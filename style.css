@@ -1,0 +1,247 @@
+body{
+    background-color: #e5f4ff;
+    margin: 0px;
+}
+*{
+    box-sizing: border-box;
+}
+nav{
+    position: fixed;
+    height: 80px;
+    width: 100%;
+    background-color: #1b4965;
+    top: 0;
+    left: 0;
+    line-height: 80px;
+    z-index: 10;
+    text-align: center;
+}
+nav a{
+    color: aliceblue;
+    text-decoration: none;
+    font-family: 標楷體;
+    font-size: xx-large;
+    padding: 14px 45px;
+}
+main{
+    padding-top: 150px;
+}
+
+h1{
+    font-family: 標楷體;
+}
+.card{
+    padding: 2% 5% 2%;
+    margin: 80px;
+    border-radius: 30px;
+    background-color: white;
+}
+
+.photo{
+    display: inline-block;
+    width: 20%;
+    border-radius: 50%;
+    vertical-align: top;
+    margin-left: 15%;
+    margin-right: 12%;
+    cursor: pointer;
+}
+
+.ugly{
+    text-align: center;
+
+}
+.about_me{
+    display: inline-block;
+    width: 50%;
+    vertical-align: top;
+}
+.skills{
+    display: inline-block;
+    vertical-align: top;
+    width: 15%;
+    margin-left: 10%;
+}
+.programming{
+    display: inline-block;
+    vertical-align: top;
+    width: 60%;
+    margin-left: 10%;
+}
+.programming .bar {
+  margin: 15px 0;
+}
+.programming .progress {
+  width: 100%;
+  height: 30px;
+  background-color: #cae9ff;
+  border-radius: 5px;
+  overflow: hidden;
+}
+.programming .fill {
+  height: 100%;
+  background-color: #1b4965;
+}
+.sport{
+    display: inline-block;
+    vertical-align: top;
+    width: 50%;
+    margin-left: 10%;
+    margin-right: 3%;
+}
+.img_block_1{
+    display: inline-block;
+    vertical-align: top;
+    width: 100%;
+    margin: 10px 0px 10px;
+}
+.img_set_1{
+    width: 30%;
+    margin-right: 10px;
+    border-radius: 10px;
+}
+.game{
+    display: inline-block;
+    vertical-align: top;
+    width: 32%;
+}
+.img_block_2{
+    display: inline-block;
+    vertical-align: top;
+    width: 100%;
+    margin-top: 17%;
+    border-radius: 10px;
+}
+.old_student{
+    display: inline-block;
+    vertical-align: top;
+    width: 85%;
+    margin-left: 10%;
+    margin-bottom: 5%;
+    background-color: rgb(213, 234, 253);
+    padding: 2%;
+    border-radius: 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+.bbq{
+    display: inline-block;
+    vertical-align: top;
+    width: 85%;
+    margin-left: 10%;
+    margin-bottom: 5%;
+    background-color: rgb(213, 234, 253);
+    padding: 2%;
+    border-radius: 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+.teach_student{
+    display: inline-block;
+    vertical-align: top;
+    width: 85%;
+    margin-left: 10%;
+    margin-bottom: 5%;
+    background-color: rgb(213, 234, 253);
+    padding: 2%;
+    border-radius: 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3); 
+}
+.img_block_3{
+    display: inline-block;
+    vertical-align: top;
+    width: 100%;
+    text-align: center
+}
+.img_set_2{
+    width: 15%;
+    margin-right: 10px;
+    border-radius: 10px;
+}
+.img_block_4{
+    display: inline-block;
+    vertical-align: top;
+    width: 100%;
+    text-align: center
+}
+.img_set_3{
+    width: 7%;
+    margin-right: 5%;
+    margin-bottom: 3%;
+    border-radius: 35%;
+}
+footer{
+    background-color: #2d4f64;
+    color: #e5f4ff;
+    height:60px;
+    text-align: center;
+    padding: 4px;
+}
+
+/* 手機版響應式設計 */
+@media screen and (max-width: 800px) {
+    nav {
+        line-height: normal;
+        padding: 10px 0;
+    }
+    nav a {
+        font-size: large;
+        padding: 10px 0;
+    }
+
+    main {
+        padding-top: 100px;
+    }
+
+    .photo {
+        display: block;
+        width: 50%;
+        margin: 0 auto 20px auto;
+    }
+
+    .about_me {
+        display: block;
+        width: 90%;
+        margin: 0 auto 20px auto;
+        text-align: center;
+    }
+
+    .skills, .programming {
+        display: block;
+        width: 90%;
+        margin: 10px auto;
+    }
+
+    .sport, .game {
+        display: block;
+        width: 90%;
+        margin: 10px auto;
+    }
+
+    .img_set_1, .img_set_2 {
+        width: 80%;
+        margin: 10px auto;
+        display: block;
+    }
+
+    .img_set_3 {
+        width: 18%;
+        margin: 10px auto;
+    }
+
+    .card {
+        margin: 20px 5%;
+        padding: 10px;
+    }
+
+    .old_student, .bbq, .teach_student {
+        width: 100%;
+        margin: 10px auto;
+    }
+
+    .img_block_3, .img_block_4 {
+        text-align: center;
+    }
+
+    footer {
+        font-size: small;
+    }
+}

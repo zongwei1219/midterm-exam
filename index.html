@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>陳宗緯的個人網頁</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <a href="#Who_am_I?">自我介紹</a>
+        <a href="#Skill">技能</a>
+        <a href="#Interest">興趣</a>
+        <a href="#Experience">經歷</a>
+        <a href="#Contact">聯絡資訊</a>
+    </nav>
+
+    <main>
+        <section id="Who_am_I?">
+            <img src="image/backgrand/title2.jpg" class="photo" id="photo" onclick="changeImage()">
+            <div class="about_me">
+                <h1>姓名：陳宗緯</h1>
+                <h2>座右銘：晚上睡不著，白天醒不來</h2>
+                <h3>年齡：20歲<br><br>
+                    學校：中原大學　資管系<br><br>
+                    興趣：打遊戲、籃球、撞球、游泳<br><br>
+                    熱愛學習新技術，也喜歡挑戰自我。<br>
+                    我目前專注在前端開發與資料管理，希望透過技術創造更便利的生活。<br>
+                    平常喜歡打球和健身，這讓我學會持續練習與不輕易放棄的態度。<br>
+                </h3>
+            </div>
+            <h1 class="ugly">↑老師你不喜歡這張照片可以點一下這張圖，但是可以不要扣我分嗎</h1>
+        </section>
+        <script>//點擊圖片可以切換圖片js
+        function changeImage() {
+            const img = document.getElementById("photo");
+            if (img.src.includes("title2.jpg")) {
+                img.src = "image/backgrand/title.jpg";
+            } else {
+                img.src = "image/backgrand/title2.jpg";
+            }
+        }
+        </script>
+
+        <section id="Skill" class="card">
+            <h1>技能</h1>
+            <div class="skills">
+                <h2 class="color">專業技能</h2>
+                <ul>
+                    <li>前端開發 (HTML / CSS / JS)</li>
+                    <li>UI/UX 設計</li>
+                    <li>資料分析</li>
+                    <li>行銷與品牌企劃</li>
+                </ul>
+            </div>
+
+            <div class="programming">
+                <h2 class="color">程式技能</h2>
+                <div class="bar">
+                    <span>C++</span>
+                    <div class="progress"><div class="fill" style="width:70%;"></div></div>
+                </div>        
+
+                <div class="bar">
+                    <span>Python</span>
+                    <div class="progress"><div class="fill" style="width:80%;"></div></div>
+                </div>    
+
+                <div class="bar">
+                    <span>HTML / CSS / JS</span>
+                    <div class="progress"><div class="fill" style="width:85%;"></div></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="Interest" class="card">
+            <h1>興趣</h1>
+            <div class="sport">
+                <h2 class="color">籃球、撞球、游泳：</h2>
+                <h3>我是一個非常喜歡運動的人，平時會和朋友們一起打籃球，<br>
+                    或者去球館打撞球，這些都是我日常的活動。</h3>
+                <div class="img_block_1">
+                    <img src="image/backgrand/sport_1.jpg" class="img_set_1">
+                    <img src="image/backgrand/sport_2.jpg" class="img_set_1">
+                    <img src="image/backgrand/sport_3.jpg" class="img_set_1">
+                </div>
+            </div>
+
+            <div class="game">
+                <h2 class="color">遊戲：</h2>
+                <img src="image/backgrand/game.jpg"class="img_block_2">        
+            </div>
+        </section>
+
+        <section id="Experience" class="card">
+            <h1>經歷</h1>
+            <article class="old_student">
+                <h2 class="color">大二 校友日司儀</h2>
+                <h3>在資管系學會擔任司儀一職，當天除了協助場地布置外，還在台上擔任司儀，負責引導會場秩序、介紹流程及嘉賓發言，並確保活動順利進行。活動結束後，我也和系學會的成員一起積極協助場地復原，確保場地整潔，並加強了與同學們的合作與溝通。</h3>
+                <div class="img_block_3">
+                    <img src="image/backgrand/experience_1_1.jpg" class="img_set_2">
+                    <img src="image/backgrand/experience_1_2.jpg" class="img_set_2">
+                    <img src="image/backgrand/experience_1_3.jpg" class="img_set_2">
+                    <img src="image/backgrand/experience_1_4.jpg" class="img_set_2">
+                </div>
+            </article>
+
+            <article class="bbq">
+                <h2 class="color">大二 系烤公關組工人</h2>
+                <h3>在系烤活動中，我擔任公關組成員，負責引導新生到指定的位置，並協助維持活動秩序。除了確保每位新生都能順利找到位置，我還積極參與帶動現場氣氛，與其他成員一同創造輕鬆愉快的氛圍。這次活動讓我認識了許多新朋友，也提升了我的溝通能力與團隊合作精神。</h3>
+                <div class="img_block_3">
+                    <img src="image/backgrand/experience_2_1.jpg" class="img_set_2">
+                    <img src="image/backgrand/experience_2_2.jpg" class="img_set_2">
+                    <img src="image/backgrand/experience_2_3.jpg" class="img_set_2">
+                    <img src="image/backgrand/experience_2_4.jpg" class="img_set_2">
+                </div>
+            </article>
+
+            <article class="teach_student">
+                <h2 class="color">大二 新生訓練導生</h2>
+                <h3>作為新生訓練的導生，我主要協助學弟妹熟悉大學生活，包括介紹學校設施、課程安排及學習資源，幫助他們快速適應大學的環境。除此之外，我也代班導師解決新生們的疑問，提供學業與生活上的建議，並與學弟妹建立良好的互動關係，讓他們更有信心面對大學的挑戰。</h3>
+                <div class="img_block_3">
+                    <img src="image/backgrand/experience_3_1.jpg" class="img_set_2">
+                    <img src="image/backgrand/experience_3_2.jpg" class="img_set_2">
+                    <img src="image/backgrand/experience_3_3.jpg" class="img_set_2">
+                    <img src="image/backgrand/experience_3_4.jpg" class="img_set_2">
+                </div>
+                
+            </article>
+        </section>
+
+        <section id="Contact" class="card">
+            <h1>聯絡資訊</h1>
+            <div class="img_block_4">
+                <a href="https://www.facebook.com/share/1AEVXTXsu9/?mibextid=wwXIfr" target="_blank">
+                    <img src="image/buttom/fb.jpg"  class="img_set_3">
+                </a>
+
+                <a href="https://line.me/ti/p/u_23kQyNmj" target="_blank">
+                    <img src="image/buttom/line.jpg" class="img_set_3">
+                </a>
+                
+                <a href="mailto:chentsungwei.jovichen@gmail.com" target="_blank">
+                    <img src="image/buttom/gmail.jpg" class="img_set_3">
+                </a>
+
+                <a href="https://www.instagram.com/_zong_wei_?igsh=MTAwZTZ6dzJ2dWVtZw%3D%3D&utm_source=qr" target="_blank">
+                    <img src="image/buttom/ig.jpg" class="img_set_3">
+                </a>
+                
+            </div>
+        </section>
+
+    </main>
+    <footer>
+        <h4>Chen Zong Wei @ 2025</h4>
+    </footer>
+</body>
+</html>
